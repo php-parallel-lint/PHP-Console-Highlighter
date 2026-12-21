@@ -20,14 +20,16 @@
         "php-parallel-lint/php-console-color": "^1.0.1"
     },
     "require-dev": {
-        "php-parallel-lint/php-code-style": "^2.0",
-        "php-parallel-lint/php-parallel-lint": "^1.0",
+        "php-parallel-lint/php-code-style": "^2.1.0",
+        "php-parallel-lint/php-parallel-lint": "^1.4.0",
         "php-parallel-lint/php-var-dump-check": "0.*",
         "phpunit/phpunit": "^4.8.36 || ^5.7.21 || ^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.1"
     },
     "replace": {
         "jakub-onderka/php-console-highlighter": "*"
     },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
     "autoload": {
         "psr-4": {
             "PHP_Parallel_Lint\\PhpConsoleHighlighter\\": "src/"
